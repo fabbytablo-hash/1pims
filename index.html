@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>PIMS — Member Registration</title>
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <main class="page">
+
+    <!-- HEADER -->
+    <header class="brand">
+
+      <img
+        src="./poga-logo.jpg"
+        alt="POGA Logo"
+        class="poga-logo"
+      >
+
+      <div class="organization">
+        PAGADIANON OFW GLOBAL ASSOCIATION
+      </div>
+
+      <div class="pims">
+        PIMS
+      </div>
+
+      <div class="system-name">
+        POGA International Management System
+      </div>
+
+      <div class="registration-title">
+        Member Registration
+      </div>
+
+    </header>
+
+
+    <!-- FORM -->
+    <form id="registrationForm" class="registration-card">
+
+      <!-- MEMBER INFORMATION -->
+      <section>
+
+        <h2>
+          <span>01</span>
+          Member Information
+        </h2>
+
+
+        <div class="field">
+
+          <label for="fullName">
+            Full Name <b>*</b>
+          </label>
+
+          <input
+            type="text"
+            id="fullName"
+            placeholder="Enter full name"
+            required
+          >
+
+        </div>
+
+
+        <div class="field">
+
+          <label for="passportNumber">
+            Passport Number <b>*</b>
+          </label>
+
+          <input
+            type="text"
+            id="passportNumber"
+            placeholder="Enter passport number"
+            required
+          >
+
+        </div>
+
+
+        <div class="field">
+
+          <label for="birthday">
+            Birthday <b>*</b>
+          </label>
+
+          <input
+            type="date"
+            id="birthday"
+            required
+          >
+
+        </div>
+
+
+        <div class="field">
+
+          <label for="countryId">
+            Country / Location of Work Abroad <b>*</b>
+          </label>
+
+          <select
+            id="countryId"
+            required
+          >
+            <option value="">
+              Select your location
+            </option>
+          </select>
+
+        </div>
+
+
+        <div class="field">
+
+          <label for="philippineAddress">
+            Philippine Address <b>*</b>
+          </label>
+
+          <textarea
+            id="philippineAddress"
+            placeholder="Enter complete Philippine address"
+            required
+          ></textarea>
+
+        </div>
+
+
+        <div class="field">
+
+          <label for="contactNumber">
+            Contact Number <b>*</b>
+          </label>
+
+          <input
+            type="tel"
+            id="contactNumber"
+            placeholder="Enter contact number"
+            required
+          >
+
+        </div>
+
+      </section>
+
+
+      <!-- EMERGENCY CONTACT -->
+      <section>
+
+        <h2>
+          <span>02</span>
+          Emergency Contact
+        </h2>
+
+
+        <div class="field">
+
+          <label for="emergencyContactPerson">
+            Emergency Contact Person <b>*</b>
+          </label>
+
+          <input
+            type="text"
+            id="emergencyContactPerson"
+            placeholder="Enter emergency contact person"
+            required
+          >
+
+        </div>
+
+
+        <div class="field">
+
+          <label for="emergencyContactNumber">
+            Emergency Contact Number <b>*</b>
+          </label>
+
+          <input
+            type="tel"
+            id="emergencyContactNumber"
+            placeholder="Enter emergency contact number"
+            required
+          >
+
+        </div>
+
+      </section>
+
+
+      <!-- PHOTO -->
+      <section>
+
+        <h2>
+          <span>03</span>
+          Member Photo
+        </h2>
+
+
+        <div class="field">
+
+          <label for="memberPhoto">
+            Upload Member Photo <b>*</b>
+          </label>
+
+          <input
+            type="file"
+            id="memberPhoto"
+            accept="image/jpeg,image/png,image/webp"
+            required
+          >
+
+          <div class="photo-note">
+            Accepted: JPG, PNG, or WebP. Maximum 5 MB.
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- MESSAGE -->
+      <div
+        id="message"
+        class="message"
+      ></div>
+
+
+      <!-- SUBMIT -->
+      <button
+        type="submit"
+        id="submitButton"
+      >
+        Submit Registration
+      </button>
+
+
+      <!-- PRIVACY -->
+      <div class="privacy">
+        Your information will be securely submitted to
+        POGA International Management System.
+      </div>
+
+    </form>
+
+
+    <!-- SUCCESS -->
+    <div
+      id="successPanel"
+      class="success-card"
+      hidden
+    >
+
+      <div class="success-icon">
+        ✓
+      </div>
+
+      <h2>
+        Registration Successful
+      </h2>
+
+      <p>
+        Your registration has been successfully submitted
+        to POGA International Management System.
+      </p>
+
+      <button
+        type="button"
+        id="registerAnother"
+      >
+        Register Another Member
+      </button>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+      PAGADIANON OFW GLOBAL ASSOCIATION<br>
+      PIMS — POGA International Management System
+    </footer>
+
+  </main>
+
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
+  ></script>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>

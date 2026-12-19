@@ -1,0 +1,670 @@
+/* =========================================
+   PIMS REGISTRATION
+   CLEAN MOBILE-FIRST DESIGN
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  background: #F5F7FA;
+  color: #1F2937;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  overflow-x: hidden;
+}
+
+
+/* =========================================
+   PAGE
+========================================= */
+
+.page {
+  width: 100%;
+  max-width: 760px;
+
+  margin: 0 auto;
+
+  padding: 18px 18px 35px;
+}
+
+
+/* =========================================
+   BRAND HEADER
+========================================= */
+
+.brand {
+  width: 100%;
+
+  margin: 0 0 18px;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.poga-logo {
+  display: block;
+
+  width: 82px !important;
+  height: 82px !important;
+
+  max-width: 82px !important;
+  max-height: 82px !important;
+
+  min-width: 82px !important;
+  min-height: 82px !important;
+
+  margin: 0 auto 9px;
+
+  object-fit: contain;
+
+  border-radius: 50%;
+}
+
+
+/* =========================================
+   ORGANIZATION
+========================================= */
+
+.organization {
+  margin: 0;
+
+  color: #172A46;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  line-height: 1.3;
+
+  letter-spacing: 0.4px;
+}
+
+
+/* =========================================
+   PIMS
+========================================= */
+
+.pims {
+  margin-top: 3px;
+
+  color: #DF7615;
+
+  font-size: 21px;
+  font-weight: 900;
+
+  line-height: 1.2;
+}
+
+
+/* =========================================
+   SYSTEM NAME
+========================================= */
+
+.system-name {
+  margin-top: 3px;
+
+  color: #243B5A;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  line-height: 1.35;
+}
+
+
+/* =========================================
+   REGISTRATION TITLE
+========================================= */
+
+.registration-title {
+  margin-top: 9px;
+
+  color: #1F2937;
+
+  font-size: 17px;
+  font-weight: 800;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================
+   REGISTRATION CARD
+========================================= */
+
+.registration-card {
+  width: 100%;
+
+  margin: 0;
+  padding: 18px 14px;
+
+  background: #FFFFFF;
+
+  border: 1px solid #E1E6ED;
+
+  border-radius: 13px;
+
+  box-shadow:
+    0 5px 18px rgba(23, 42, 70, 0.08);
+}
+
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.registration-card section {
+  width: 100%;
+
+  margin: 0 0 20px;
+}
+
+.registration-card section:last-of-type {
+  margin-bottom: 15px;
+}
+
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+.registration-card h2 {
+  width: 100%;
+
+  margin: 0 0 13px;
+  padding: 0 0 8px;
+
+  border-bottom: 2px solid #FFF1DF;
+
+  color: #172A46;
+
+  font-size: 12px;
+  font-weight: 900;
+
+  line-height: 1.3;
+}
+
+.registration-card h2 span {
+  color: #DF7615;
+}
+
+
+/* =========================================
+   FIELD
+========================================= */
+
+.field {
+  width: 100%;
+
+  margin: 0 0 12px;
+}
+
+
+/* =========================================
+   LABEL
+========================================= */
+
+.field label {
+  display: block;
+
+  width: 100%;
+
+  margin: 0 0 5px;
+
+  color: #172A46;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  line-height: 1.3;
+}
+
+.field label b {
+  color: #DF7615;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.field input,
+.field select,
+.field textarea {
+  display: block;
+
+  width: 100% !important;
+
+  margin: 0;
+
+  padding: 9px 10px;
+
+  border: 1px solid #D9DEE7;
+
+  border-radius: 8px;
+
+  background: #FFFFFF;
+
+  color: #1F2937;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  font-size: 13px;
+
+  line-height: 1.4;
+
+  outline: none;
+}
+
+
+/* =========================================
+   INPUT HEIGHT
+========================================= */
+
+.field input,
+.field select {
+  height: 43px;
+}
+
+.field textarea {
+  min-height: 82px;
+
+  resize: vertical;
+}
+
+
+/* =========================================
+   FOCUS
+========================================= */
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: #F28C28;
+
+  box-shadow:
+    0 0 0 3px rgba(242, 140, 40, 0.12);
+}
+
+
+/* =========================================
+   FILE
+========================================= */
+
+.field input[type="file"] {
+  height: auto;
+
+  min-height: 43px;
+
+  padding: 8px;
+
+  background: #FAFBFC;
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   PHOTO NOTE
+========================================= */
+
+.photo-note {
+  margin-top: 5px;
+
+  color: #6B7280;
+
+  font-size: 9px;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+.message {
+  width: 100%;
+
+  min-height: 0;
+
+  margin: 0 0 10px;
+
+  padding: 0;
+
+  font-size: 11px;
+
+  line-height: 1.4;
+
+  text-align: center;
+}
+
+.message.error {
+  padding: 9px;
+
+  border-radius: 8px;
+
+  background: #FDECEC;
+
+  color: #B42318;
+}
+
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+#submitButton {
+  display: block;
+
+  width: 100% !important;
+
+  height: 45px;
+
+  margin: 0;
+
+  padding: 0 12px;
+
+  border: 0;
+
+  border-radius: 9px;
+
+  background: #F28C28;
+
+  color: #FFFFFF;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+#submitButton:hover {
+  background: #DF7615;
+}
+
+#submitButton:disabled {
+  opacity: 0.65;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   PRIVACY
+========================================= */
+
+.privacy {
+  width: 100%;
+
+  margin-top: 11px;
+
+  padding: 9px 10px;
+
+  border-radius: 8px;
+
+  background: #FFF1DF;
+
+  color: #243B5A;
+
+  font-size: 9px;
+
+  line-height: 1.45;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   SUCCESS CARD
+========================================= */
+
+.success-card {
+  width: 100%;
+
+  margin: 0;
+
+  padding: 25px 16px;
+
+  background: #FFFFFF;
+
+  border: 1px solid #E1E6ED;
+
+  border-radius: 13px;
+
+  box-shadow:
+    0 5px 18px rgba(23, 42, 70, 0.08);
+
+  text-align: center;
+}
+
+
+/* =========================================
+   SUCCESS ICON
+========================================= */
+
+.success-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 50px;
+  height: 50px;
+
+  margin: 0 auto 10px;
+
+  border-radius: 50%;
+
+  background: #EAF7EE;
+
+  color: #217A3E;
+
+  font-size: 26px;
+  font-weight: 900;
+}
+
+
+/* =========================================
+   SUCCESS TEXT
+========================================= */
+
+.success-card h2 {
+  margin: 0 0 8px;
+
+  color: #172A46;
+
+  font-size: 20px;
+}
+
+.success-card p {
+  margin: 0 0 17px;
+
+  color: #6B7280;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   REGISTER ANOTHER
+========================================= */
+
+#registerAnother {
+  width: 100%;
+
+  height: 44px;
+
+  border: 0;
+
+  border-radius: 9px;
+
+  background: #172A46;
+
+  color: #FFFFFF;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+  width: 100%;
+
+  margin-top: 14px;
+
+  color: #6B7280;
+
+  font-size: 9px;
+
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   HIDDEN
+========================================= */
+
+[hidden] {
+  display: none !important;
+}
+
+
+/* =========================================
+   VERY SMALL PHONES
+========================================= */
+
+@media (max-width: 360px) {
+
+  .page {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .poga-logo {
+    width: 72px !important;
+    height: 72px !important;
+
+    max-width: 72px !important;
+    max-height: 72px !important;
+
+    min-width: 72px !important;
+    min-height: 72px !important;
+  }
+
+  .organization {
+    font-size: 10px;
+  }
+
+  .pims {
+    font-size: 19px;
+  }
+
+  .system-name {
+    font-size: 9px;
+  }
+
+  .registration-title {
+    font-size: 16px;
+  }
+
+  .registration-card {
+    padding: 15px 12px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 12px;
+  }
+}
+
+
+/* =========================================
+   TABLET / DESKTOP
+========================================= */
+
+@media (min-width: 600px) {
+
+  .page {
+    padding-top: 28px;
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+
+  .poga-logo {
+    width: 120px !important;
+    height: 120px !important;
+
+    max-width: 120px !important;
+    max-height: 120px !important;
+
+    min-width: 120px !important;
+    min-height: 120px !important;
+  }
+
+  .organization {
+    font-size: 14px;
+  }
+
+  .pims {
+    font-size: 27px;
+  }
+
+  .system-name {
+    font-size: 13px;
+  }
+
+  .registration-title {
+    font-size: 21px;
+  }
+
+  .registration-card {
+    padding: 25px 28px;
+  }
+
+  .field label {
+    font-size: 12px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 14px;
+  }
+}
